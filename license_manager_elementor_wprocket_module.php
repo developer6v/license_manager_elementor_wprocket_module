@@ -23,8 +23,8 @@ function license_manager_elementor_wprocket_module_deactivate() {
 }
 
 function license_manager_elementor_wprocket_module_output() {
-    echo assets();
-    echo config();
+    echo lmew_assets();
+    echo lmew_config();
 }
 
 

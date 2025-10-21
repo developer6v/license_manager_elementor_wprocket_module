@@ -1,5 +1,5 @@
 <?php
-function assets() {
+function lmew_assets() {
     $base_url = 'https://' . $_SERVER['HTTP_HOST'] . '/modules/addons/custom_features_for_whmcs/public';
     
     $version = time(); 

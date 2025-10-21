@@ -1,7 +1,7 @@
 <?php
 
 
-function config() {
+function lmew_config() {
 
     $layout = '
     ';
